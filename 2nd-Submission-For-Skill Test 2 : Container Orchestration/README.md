@@ -249,6 +249,10 @@ Output:
 /home/amya
 ```
 
+The step-7 is shown in below picture
+
+<img width="1917" height="570" alt="image" src="https://github.com/user-attachments/assets/87302d76-dc8b-438a-8826-a7bada67b937" />
+
 ---
 
 ## 8. KIND Cluster Creation
