@@ -2273,44 +2273,6 @@ Recommended screenshots:
 32. Successful GitHub push.
 33. Final GitHub repository structure.
 
-### Uploading README and Screenshots
-
-After saving this README.md file and adding the screenshots,
-execute the following commands.
-
-```bash
-cd ~/Microservices-Task
-```
-
-```bash
-git add "2nd-Submission-For-Skill Test 2 : Container Orchestration/README.md"
-```
-
-```bash
-git add "2nd-Submission-For-Skill Test 2 : Container Orchestration/Screenshots/"
-```
-
-```bash
-git status
-```
-
-```bash
-git commit -m "Added Kubernetes assignment documentation and screenshots"
-```
-
-```bash
-git pull --rebase origin main
-```
-
-```bash
-git push origin main
-```
-
-If credentials are not cached, use the Personal Access Token
-authentication method described in Section 30.
-
----
-
 ## 32. Resource Cleanup
 
 Perform cleanup only after completing the application testing,
