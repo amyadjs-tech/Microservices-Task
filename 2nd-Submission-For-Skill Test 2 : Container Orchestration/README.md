@@ -793,6 +793,11 @@ CMD ["npm", "start"]
 
 ---
 
+The step-13 is shown in below pictures
+
+<img width="1917" height="1025" alt="image" src="https://github.com/user-attachments/assets/54dff590-f784-4886-a668-922f2ec4f7b0" />
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/88350b06-1938-4fbc-a9bb-a42505c03aad" />
+
 ## 14. Docker Image Creation
 
 Navigate to the Microservices directory.
@@ -829,6 +834,14 @@ All four Docker images were successfully built.
 
 ---
 
+The step-14 is shown in below pictures
+
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/f9723ad3-586e-4d63-9bd6-3824b3fee7e5" />
+<img width="1917" height="357" alt="image" src="https://github.com/user-attachments/assets/42b1627b-34ab-4be4-af86-7eb66ecb0546" />
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/756dc50f-71c9-432d-a9ea-7a2cc2397f8e" />
+
+
+
 ## 15. Docker Image Verification
 
 List all available Docker images.
@@ -855,6 +868,11 @@ Successfully created images:
 The Docker images are initially stored in the local Docker environment.
 
 ---
+
+The step-15 is shown in below pictures
+
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/f3b3f0e8-d587-4e59-ad82-89ba842da388" />
+<img width="1917" height="692" alt="image" src="https://github.com/user-attachments/assets/d720cfc0-99b2-4428-9761-63b470a0c8c3" />
 
 ## 16. Loading Docker Images into KIND
 
@@ -906,6 +924,10 @@ docker.io/library/user-service      1.0.0
 No external container registry is required for this local deployment.
 
 ---
+
+The step-16 is shown in below picture
+
+<img width="1917" height="737" alt="image" src="https://github.com/user-attachments/assets/0cc709af-81c7-443a-a55c-87566858c828" />
 
 ## 17. GitHub Repository Synchronization
 
@@ -974,6 +996,12 @@ ls -lrt
 
 ---
 
+The step-17 is shown in below pictures
+
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/c6c72d1c-fa9f-484a-b615-e66c6b09b0b7" />
+<img width="1917" height="1027" alt="image" src="https://github.com/user-attachments/assets/a74a77cd-55c7-4ddf-b4cb-d27a7bc2943e" />
+
+
 ## 18. Submission Directory Creation
 
 The following directory is used for the Kubernetes assignment:
@@ -1039,6 +1067,12 @@ the Gateway Service source code.
 
 ---
 
+The step-18 is shown in below pictures
+
+<img width="1917" height="1025" alt="image" src="https://github.com/user-attachments/assets/93c970cb-1426-4fb0-a8e4-13d9123ca301" />
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/48120b07-67f7-4d1f-a449-263e7133b1c0" />
+<img width="1917" height="280" alt="image" src="https://github.com/user-attachments/assets/9d0279b1-962d-4b01-aab1-f0c19a3a810b" />
+
 ## 19. Kubernetes Deployment YAML Files
 
 The following manifests provide a reproducible deployment
@@ -1092,8 +1126,6 @@ spec:
             initialDelaySeconds: 10
             periodSeconds: 15
 ```
-
-Save the file using CTRL+O, Enter and CTRL+X.
 
 ### 19.2 Product Service Deployment
 
@@ -1240,6 +1272,13 @@ spec:
 
 ---
 
+The step-19 is shown in below pictures
+
+<img width="1917" height="1030" alt="image" src="https://github.com/user-attachments/assets/0599e57a-eb54-4f95-8270-73930c251809" />
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/b94f612e-c7c7-4d64-a734-956a07061fa8" />
+<img width="1917" height="1025" alt="image" src="https://github.com/user-attachments/assets/a262efb5-c1a7-4eaa-85dc-2c54b737715d" />
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/c45b730b-104e-4f9d-9e96-7b343a8c750d" />
+
 ## 20. Kubernetes Service YAML Files
 
 Kubernetes Services provide stable networking and DNS names
@@ -1371,6 +1410,11 @@ The fully qualified DNS name is:
 user-service.microservices.svc.cluster.local
 ```
 
+The step-20 is shown in below pictures
+
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/e8564694-fbca-4175-9ce8-18c1eea26be9" />
+<img width="1917" height="1030" alt="image" src="https://github.com/user-attachments/assets/4165279a-16dc-42c3-a789-98ddcc1c0157" />
+
 ---
 
 ## 21. Deploying the Application
@@ -1431,6 +1475,10 @@ service/order-service created
 service/product-service created
 service/user-service created
 ```
+
+The step-21 is shown in below picture
+
+<img width="1917" height="655" alt="image" src="https://github.com/user-attachments/assets/a61a02e8-e41d-4bdb-8817-61bc020b6063" />
 
 ---
 
@@ -1518,6 +1566,12 @@ kubectl rollout status deployment/order-service -n microservices
 kubectl rollout status deployment/gateway-service -n microservices
 ```
 
+The step-22 is shown in below pictures
+
+<img width="1917" height="1016" alt="image" src="https://github.com/user-attachments/assets/1a3f3f0f-08f8-4bc5-9d19-5e1af9b5a5e9" />
+<img width="1917" height="1025" alt="image" src="https://github.com/user-attachments/assets/75ab68d1-ff36-4d0b-a16f-2c6fa0efef81" />
+<img width="1917" height="1025" alt="image" src="https://github.com/user-attachments/assets/b6233d43-4afe-4984-a158-a132ab1430a5" />
+
 ---
 
 ## 23. Accessing the Gateway Service
@@ -1548,6 +1602,10 @@ Application URL:
 ```text
 http://localhost:3003
 ```
+
+The step-23 is shown in below picture
+
+<img width="1917" height="427" alt="image" src="https://github.com/user-attachments/assets/93e9ec6a-8b79-4690-ba7c-2f283c98e5c3" />
 
 ---
 
@@ -1704,6 +1762,12 @@ service-to-service communication.
 
 ---
 
+The step-24 is shown in below pictures
+
+<img width="1917" height="1025" alt="image" src="https://github.com/user-attachments/assets/25d56049-ee81-4d2e-8cc8-3c702576694b" />
+<img width="1917" height="1021" alt="image" src="https://github.com/user-attachments/assets/667fb88b-a0da-45bf-b954-adbd46460f82" />
+<img width="1917" height="265" alt="image" src="https://github.com/user-attachments/assets/543c4b08-9081-4651-aabc-4cc44b60260e" />
+
 ## 25. Logs and Troubleshooting
 
 ### Verify User Service Logs
@@ -1782,6 +1846,10 @@ Verify rollout status.
 kubectl rollout status deployment/gateway-service -n microservices
 ```
 
+The step-25 is shown in below picture
+
+<img width="1917" height="682" alt="image" src="https://github.com/user-attachments/assets/d2e7ea4c-b4e7-4216-a739-d2c4cdd3e1e3" />
+
 ---
 
 ## 26. Scaling the Application
@@ -1851,6 +1919,10 @@ kubectl scale deployment product-service --replicas=1 -n microservices
 kubectl scale deployment gateway-service --replicas=1 -n microservices
 ```
 
+The step-26 is shown in below picture
+
+<img width="1917" height="1021" alt="image" src="https://github.com/user-attachments/assets/7fc0b7fb-5ed7-4297-84c6-2ab75d7ca4e6" />
+
 ---
 
 ## 27. Kubernetes Self-Healing
@@ -1889,6 +1961,10 @@ kubectl get pods -n microservices
 This demonstrates Kubernetes self-healing capabilities.
 
 ---
+
+The step-27 is shown in below picture
+
+<img width="1917" height="517" alt="image" src="https://github.com/user-attachments/assets/204920cc-795f-455c-85a5-c83284973145" />
 
 ## 28. Project Folder Structure
 
@@ -2149,6 +2225,12 @@ git log -1 --oneline
 https://github.com/amyadjs-tech/Microservices-Task/tree/main/2nd-Submission-For-Skill%20Test%202%20%3A%20Container%20Orchestration
 
 ---
+
+The steps 29 and 30 are shown in below pictures
+
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/d8f34239-f554-44e4-9ace-75f8c2e4d04b" />
+<img width="1917" height="1021" alt="image" src="https://github.com/user-attachments/assets/b78bd94b-1722-4171-8ec3-d30a107e0ade" />
+<img width="1917" height="1021" alt="image" src="https://github.com/user-attachments/assets/8cb40c3a-0e96-4fb2-9516-897ff6d26c1a" />
 
 ## 31. Screenshots
 
