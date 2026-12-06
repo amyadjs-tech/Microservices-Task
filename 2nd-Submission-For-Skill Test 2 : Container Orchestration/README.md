@@ -1032,7 +1032,7 @@ Each microservice initially uses one replica.
 Create the YAML file.
 
 ```bash
-nano deployments/user-service.yaml
+vi deployments/user-service.yaml
 ```
 
 Add the following configuration.
@@ -1078,7 +1078,7 @@ Save the file using CTRL+O, Enter and CTRL+X.
 ### 19.2 Product Service Deployment
 
 ```bash
-nano deployments/product-service.yaml
+vi deployments/product-service.yaml
 ```
 
 ```yaml
@@ -1120,7 +1120,7 @@ spec:
 ### 19.3 Order Service Deployment
 
 ```bash
-nano deployments/order-service.yaml
+vi deployments/order-service.yaml
 ```
 
 ```yaml
@@ -1162,7 +1162,7 @@ spec:
 ### 19.4 Gateway Service Deployment
 
 ```bash
-nano deployments/gateway-service.yaml
+vi deployments/gateway-service.yaml
 ```
 
 ```yaml
@@ -1228,7 +1228,7 @@ for communication between microservices.
 ### 20.1 User Service
 
 ```bash
-nano services/user-service.yaml
+vi services/user-service.yaml
 ```
 
 ```yaml
@@ -1250,7 +1250,7 @@ spec:
 ### 20.2 Product Service
 
 ```bash
-nano services/product-service.yaml
+vi services/product-service.yaml
 ```
 
 ```yaml
@@ -1272,7 +1272,7 @@ spec:
 ### 20.3 Order Service
 
 ```bash
-nano services/order-service.yaml
+vi services/order-service.yaml
 ```
 
 ```yaml
@@ -1294,7 +1294,7 @@ spec:
 ### 20.4 Gateway Service
 
 ```bash
-nano services/gateway-service.yaml
+vi services/gateway-service.yaml
 ```
 
 ```yaml
