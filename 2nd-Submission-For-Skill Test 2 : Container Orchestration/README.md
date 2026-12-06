@@ -681,6 +681,13 @@ Order data is not permanently stored in a database.
 
 ---
 
+The step-12 is shown in below pictures
+
+<img width="1917" height="1025" alt="image" src="https://github.com/user-attachments/assets/391553ee-6a65-4c9b-90d4-d59571731a80" />
+<img width="1917" height="1025" alt="image" src="https://github.com/user-attachments/assets/7dd11f1b-77a3-4337-aca1-2b4a1b018636" />
+<img width="1910" height="1021" alt="image" src="https://github.com/user-attachments/assets/a0b6a320-a204-4ef5-bcd4-d1a29a31304b" />
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/0223e4f8-5d7d-4464-8868-fe1cff3169f5" />
+
 ## 13. Dockerfile Verification
 
 All four microservices use Node.js 20 Alpine as the base image.
