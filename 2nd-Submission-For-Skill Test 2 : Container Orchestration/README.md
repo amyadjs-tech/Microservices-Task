@@ -303,6 +303,10 @@ Output:
 microservices-cluster
 ```
 
+The step-8 is shown in below picture
+
+<img width="1917" height="610" alt="image" src="https://github.com/user-attachments/assets/8eb41879-f72e-4c1d-97ae-e7fddf28bb69" />
+
 ---
 
 ## 9. Kubernetes Context Verification
