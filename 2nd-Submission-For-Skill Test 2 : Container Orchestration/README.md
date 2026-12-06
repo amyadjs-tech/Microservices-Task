@@ -377,6 +377,10 @@ Verify cluster information again.
 kubectl cluster-info
 ```
 
+The step-9 is shown in below picture
+
+<img width="1917" height="686" alt="image" src="https://github.com/user-attachments/assets/3414774d-31a2-472a-a90c-469c60bd5554" />
+
 ---
 
 ## 10. Namespace Creation
@@ -419,6 +423,11 @@ Purpose of namespace:
 - Helps avoid naming conflicts.
 
 ---
+
+The step-10 is shown in below picture
+
+<img width="1917" height="327" alt="image" src="https://github.com/user-attachments/assets/ace28440-e334-4aa7-b245-3b3ccf9308d8" />
+
 
 ## 11. Source Code Repository
 
@@ -502,6 +511,10 @@ Dockerfile
 app.js
 package.json
 ```
+
+The step-11 is shown in below picture
+
+<img width="1917" height="772" alt="image" src="https://github.com/user-attachments/assets/954af017-81f2-4efc-ab21-b0bc82464dd4" />
 
 ---
 
